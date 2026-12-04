@@ -1,6 +1,5 @@
 # Project Data & Saved Models (stored on Google Drive)
 data/
-models/
 
 # Virtual Environments
 .venv/
