@@ -180,23 +180,6 @@
 │   ├── 01_data_ingestion_and_cleaning.ipynb
 │   ├── 02_eda_and_storm_anomalies.ipynb
 │   ├── 03_feature_engineering_and_model_selection.ipynb
-│   └── 04_tuning_and_final_evaluation.ipynb
-├── src/
-│   ├── buoy_config.py   # метаданные буев и коды пропусков NOAA
-│   └── features.py      # построение признаков
-├── models/              # финальные модели и model_card.json
-└── reports/figures/     # графики
-```
-
-```
-├── data/
-│   ├── raw/          # исходные файлы NOAA (Google Диск)
-│   ├── interim/      # часовые таблицы по буям
-│   └── processed/    # train/val/test.csv, features_{train,val,test}.parquet
-├── notebooks/
-│   ├── 01_data_ingestion_and_cleaning.ipynb
-│   ├── 02_eda_and_storm_anomalies.ipynb
-│   ├── 03_feature_engineering_and_model_selection.ipynb
 │   ├── 04_tuning_and_final_evaluation.ipynb
 │   ├── 05_interpretation_and_error_analysis.ipynb
 │   └── 06_shap_features.ipynb
